@@ -1,10 +1,18 @@
 # Alexander Kustov
 
-**Curiosity. Engineering. Execution.**
+**CTO · AI orchestration at scale · Open-source engineering**
 
-London-based technical leader building digital products, interactive experiences and AI-native tools.
+London-based technical leader exploring how to scale software delivery through AI orchestration. I coordinate AI agents across research, design, implementation, testing and deployment, combining open-source tooling with structured context, repeatable workflows and human oversight.
 
 CTO at [Axate](https://www.axate.com/about-team), where I work on technology that helps publishers monetise digital content.
+
+## Current focus
+
+- **Multi-agent orchestration:** coordinating specialist agents across the software development lifecycle, rather than using AI solely for code generation.
+- **Agent-readable software:** structured data, `llms.txt`, explicit project context and documented design constraints for humans and agents.
+- **Continuous delivery:** rapid experiments, automated checks, reproducible builds and improvements to live projects.
+
+The projects below are practical experiments in this approach, built in public.
 
 ## Selected projects
 
@@ -44,7 +52,7 @@ A minimalist photography journal with an automated image-processing pipeline, op
 
 ## What I work with
 
-Engineering leadership · Product design · Ruby on Rails · JavaScript · Interactive 3D · AI agents · Automation
+AI agent orchestration · Engineering leadership · Open-source tooling · Automation · Ruby on Rails · JavaScript · Interactive 3D · Product design
 
 ---
 
