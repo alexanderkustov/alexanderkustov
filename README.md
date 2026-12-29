@@ -1,13 +1,16 @@
 # Alexander Kustov
 
-**CTO · AI orchestration at scale · Open-source engineering**
+**CTO · Cost-efficient AI at scale · Open-source orchestration**
 
-London-based technical leader exploring how to scale software delivery through AI orchestration. I coordinate AI agents across research, design, implementation, testing and deployment, combining open-source tooling with structured context, repeatable workflows and human oversight.
+London-based technical leader focused on reducing the cost of AI at scale through open-source engineering and multi-agent orchestration. I build around a straightforward principle: AI should deliver more value to its users, not simply more revenue to its providers.
+
+I coordinate AI agents across research, design, implementation, testing and deployment, combining open-source tooling with structured context, repeatable workflows and human oversight. The goal is lower operating costs, greater control over infrastructure and less vendor lock-in.
 
 CTO at [Axate](https://www.axate.com/about-team), where I work on technology that helps publishers monetise digital content.
 
 ## Current focus
 
+- **AI economics:** reducing unnecessary model and infrastructure costs through efficient orchestration, reusable open-source components and the right tool for each task.
 - **Multi-agent orchestration:** coordinating specialist agents across the software development lifecycle, rather than using AI solely for code generation.
 - **Agent-readable software:** structured data, `llms.txt`, explicit project context and documented design constraints for humans and agents.
 - **Continuous delivery:** rapid experiments, automated checks, reproducible builds and improvements to live projects.
