@@ -24,6 +24,24 @@ A strength-training companion combining structured programming, exercise visuali
 
 [Live demo](https://alexanderkustov.github.io/workout/) · [Source code](https://github.com/alexanderkustov/workout) · [Agent documentation](https://alexanderkustov.github.io/workout/llms.txt)
 
+### 03 / Bandō 33
+
+A digital companion to Japan's 33-temple Bandō pilgrimage, combining an interactive Three.js atlas, route planning, daylight estimates, local progress tracking and structured AI itinerary prompts.
+
+[Live demo](https://able-purpose-bando.surge.sh/) · [Source code](https://github.com/alexanderkustov/bando-33)
+
+### 04 / Fridgestock
+
+A full-stack household inventory manager with automatic grocery lists, optimistic UI and atomic stock updates. Built with React, Vite, Netlify Functions and PostgreSQL.
+
+[Source code](https://github.com/alexanderkustov/fridgestock)
+
+### 05 / Field Notes
+
+A minimalist photography journal with an automated image-processing pipeline, optimised image derivatives and a chronological visual archive. Built with Vite.
+
+[Photography journal](https://alxndr.co) · [Source code](https://github.com/alexanderkustov/field-notes)
+
 ## What I work with
 
 Engineering leadership · Product design · Ruby on Rails · JavaScript · Interactive 3D · AI agents · Automation
